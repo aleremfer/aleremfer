@@ -130,7 +130,7 @@ Open to **fully remote collaborations** involving:
 - Multilingual evaluation and localization quality
 - Research datasets, annotation methodologies, and factuality assessment
 
-**Email:** alejandro.remeseiro@gmail.com  
+**Email:** alejandro.remeseiro(at)gmail.com  
 **LinkedIn:** [Alejandro Remeseiro Fernández](https://www.linkedin.com/in/alejandro-remeseiro-fern%C3%A1ndez-44a02427/)  
 **Upwork:** [Professional profile](https://www.upwork.com/freelancers/~015bb79bd0df3c5e7f)  
 **Substack:** [Research notes and essays](https://alejandroremeseiro.substack.com/)
